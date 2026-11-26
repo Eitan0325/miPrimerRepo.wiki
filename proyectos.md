@@ -1,0 +1,1 @@
+following the structure, the proyect will start with drawings and sketches as a basis for this
